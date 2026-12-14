@@ -124,16 +124,19 @@ def main() -> None:
     if not api_key:
         sys.exit("Error: GEMINI_API_KEY not set. Copy .env.example to .env and add your key.")
 
-    client = genai.Client(api_key=api_key)
-    model = pick_video_model(client, os.getenv("VIDEO_MODEL"))
-    print(f"[info] Using video model: {model}")
-
     root = Path(__file__).parent
     if args.episode:
         targets = [root / args.episode]
     else:
-        targets = sorted(p for p in root.iterdir() if p.is_dir() and p.name.startswith("ep"))
+        targets = sorted(p for p in root.iterdir() if p.is_dir() and p.name.startswith("ep")
+                         and not (p / "astra.mp4").exists())
 
+    if not args.force and all((p / "final.mp4").exists() for p in targets):
+        print("All Omni episodes are rendered.")
+        return
+    client = genai.Client(api_key=api_key)
+    model = pick_video_model(client, os.getenv("VIDEO_MODEL"))
+    print(f"[info] Using video model: {model}")
     for ep in targets:
         animate_episode(api_key, model, ep, force=args.force)
 
