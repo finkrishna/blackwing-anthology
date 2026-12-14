@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Six short loops in tribute to Douglas Adams and Dirk Gently."><meta property="og:image" content="https://finkrishna.github.io/blackwing-anthology/ep01-dreamers-basement/poster.jpg"><title>Blackwing Anthology · Six interconnected loops</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;padding:32px 0 50px;width:min(92%,1080px);background:#111210;color:#faf4e6;font:16px/1.55 system-ui}
+header,nav,footer,figcaption{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header,footer,small{font:12px ui-monospace,monospace;text-transform:uppercase;letter-spacing:.12em;color:#e3be80}
+a{color:inherit;text-underline-offset:4px}
+h1,h2{font:normal clamp(42px,7.5vw,88px)/1.05 Georgia;letter-spacing:-.045em;margin:28px 0 18px}
+h2{font-size:clamp(20px,2vw,26px);letter-spacing:-.02em;margin:9px 0}
+p{max-width:770px;color:#c3c2b9;margin:10px 0}
+.lead{font:clamp(20px,2.1vw,25px)/1.4 Georgia;color:#faf4e6}
+nav{border-block:1px solid #414039;padding:13px 0;margin:26px 0;flex-wrap:wrap}
+button{cursor:pointer;background:transparent;border:1px solid #84755a;color:inherit;border-radius:28px;padding:9px 15px;font:14px system-ui}
+button:hover,button[aria-pressed=true],#play{background:#e3be80;color:#111210}
+main{display:grid;grid-template-columns:repeat(3,1fr);gap:32px 22px}
+figure{margin:0;min-width:0}
+.frame{position:relative;aspect-ratio:9/16;background:#222}
+video,img{display:block;width:100%;height:100%;object-fit:contain}
+img{position:absolute;inset:0;visibility:hidden}
+.stills img{visibility:visible}
+figcaption{margin-top:14px;font:13px system-ui;color:#bbb9af}
+footer{border-top:1px solid #414039;margin-top:36px;padding-top:20px}
+@media(max-width:850px){main{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:570px){main{grid-template-columns:1fr}header,footer,small{font-size:10px}nav{position:sticky;top:0;background:#111210;z-index:2}nav small{display:none}}
+</style>
+<header><span>Holistic Detective Agency · Case files</span><a href="https://github.com/finkrishna/blackwing-anthology">GitHub ↗</a></header>
+<h1>Blackwing Anthology</h1>
+<p class="lead">A toast to Douglas Adams for inventing Dirk Gently, the detective who could look at a sofa stuck halfway up a staircase and suspect the universe.</p>
+<p>Six little experiments in the interconnectedness of all things. I started with stills from Nano Banana 3 and tried two ways of bringing them to life. Gemini Omni animated the first three. GPT-6.3 Astra wrote the code that animates the next three.</p>
+<nav><small>Six silent loops</small><div><button id="play">Play all</button> <button id="compare" aria-pressed="false">Show stills</button></div></nav>
+<main>
+<figure id="ep01">
+  <div class="frame">
+    <video muted loop playsinline controls preload="metadata" aria-label="The Dreamer's Basement" poster="ep01-dreamers-basement/poster.jpg" src="ep01-dreamers-basement/final.mp4"></video>
+    <img loading="lazy" src="ep01-dreamers-basement/poster.jpg" alt="The Dreamer's Basement master still">
+  </div>
+  <figcaption><small>01 / Omni 1.2 Flash</small><a href="ep01-dreamers-basement/final.mp4">Open MP4 ↗</a></figcaption>
+  <h2>The Dreamer's Basement</h2>
+</figure>
+<figure id="ep02">
+  <div class="frame">
+    <video muted loop playsinline controls preload="metadata" aria-label="The Blackwing Containment Shelf" poster="ep02-blackwing-shelf/poster.jpg" src="ep02-blackwing-shelf/final.mp4"></video>
+    <img loading="lazy" src="ep02-blackwing-shelf/poster.jpg" alt="The Blackwing Containment Shelf master still">
+  </div>
+  <figcaption><small>02 / Omni 1.2 Flash</small><a href="ep02-blackwing-shelf/final.mp4">Open MP4 ↗</a></figcaption>
+  <h2>The Blackwing Containment Shelf</h2>
+</figure>
+<figure id="ep03">
+  <div class="frame">
+    <video muted loop playsinline controls preload="metadata" aria-label="The Portal Collision" poster="ep03-portal-collision/poster.jpg" src="ep03-portal-collision/final.mp4"></video>
+    <img loading="lazy" src="ep03-portal-collision/poster.jpg" alt="The Portal Collision master still">
+  </div>
+  <figcaption><small>03 / Omni 1.2 Flash</small><a href="ep03-portal-collision/final.mp4">Open MP4 ↗</a></figcaption>
+  <h2>The Portal Collision</h2>
+</figure>
+<figure id="ep04">
+  <div class="frame">
+    <video muted loop playsinline controls preload="metadata" aria-label="The Impossible Staircase Sofa" poster="ep04-impossible-staircase-sofa/poster.jpg" src="ep04-impossible-staircase-sofa/astra.mp4"></video>
+    <img loading="lazy" src="ep04-impossible-staircase-sofa/poster.jpg" alt="The Impossible Staircase Sofa master still">
+  </div>
+  <figcaption><small>04 / Astra 6.3</small><a href="ep04-impossible-staircase-sofa/astra.mp4">Open MP4 ↗</a></figcaption>
+  <h2>The Impossible Staircase Sofa</h2>
+</figure>
+<figure id="ep05">
+  <div class="frame">
+    <video muted loop playsinline controls preload="metadata" aria-label="The Electric Monk" poster="ep05-electric-monk/poster.jpg" src="ep05-electric-monk/astra.mp4"></video>
+    <img loading="lazy" src="ep05-electric-monk/poster.jpg" alt="The Electric Monk master still">
+  </div>
+  <figcaption><small>05 / Astra 6.3</small><a href="ep05-electric-monk/astra.mp4">Open MP4 ↗</a></figcaption>
+  <h2>The Electric Monk</h2>
+</figure>
+<figure id="ep06">
+  <div class="frame">
+    <video muted loop playsinline controls preload="metadata" aria-label="The Kitten-Shark" poster="ep06-kitten-shark/poster.jpg" src="ep06-kitten-shark/astra.mp4"></video>
+    <img loading="lazy" src="ep06-kitten-shark/poster.jpg" alt="The Kitten-Shark master still">
+  </div>
+  <figcaption><small>06 / Astra 6.3</small><a href="ep06-kitten-shark/astra.mp4">Open MP4 ↗</a></figcaption>
+  <h2>The Kitten-Shark</h2>
+</figure>
+</main>
+<footer><span>Blackwing · An unofficial tribute</span><a href="#">Back to top ↑</a></footer>
+<script>
+const films=[...document.querySelectorAll('video')],play=document.querySelector('#play'),compare=document.querySelector('#compare');
+const playing=()=>films.some(v=>!v.paused);
+function label(){play.textContent=playing()?'Pause all':'Play all'}
+function toggle(){
+ const pause=playing();
+ for(const film of films)if(pause)film.pause();else film.play().catch(label);
+}
+play.onclick=toggle;
+compare.onclick=()=>{
+ const still=document.body.classList.toggle('stills');
+ compare.setAttribute('aria-pressed',still);
+ compare.textContent=still?'Show films':'Show stills';
+};
+for(const film of films){
+ film.onplay=film.onpause=label;
+}
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)toggle();
+</script>
+</html>
