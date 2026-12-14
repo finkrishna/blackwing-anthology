@@ -1,5 +1,7 @@
 # Blackwing Anthology
 
+**[Watch all six films in the screening room ↗](https://finkrishna.github.io/blackwing-anthology/)**
+
 A toast to Douglas Adams for inventing Dirk Gently, the detective who could look at a sofa stuck halfway up a staircase and suspect the universe.
 
 Six little experiments in the interconnectedness of all things. I started with stills from Nano Banana 3 and tried two ways of bringing them to life. Gemini Omni animated the first three. GPT-6.3 Astra wrote the code that animates the next three.
