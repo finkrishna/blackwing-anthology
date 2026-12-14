@@ -10,11 +10,11 @@ Surreal vertical (`9:16`) cinemagraph & animation anthology loosely inspired by 
 
 ## Episodes
 
-| # | Slug | Title | Bundled Assets |
+| # | Slug | Title | Status |
 |---|---|---|---|
-| 01 | `ep01-dreamers-basement` | The Dreamer's Basement (Project Moloch / Wendimoor) | `still-master.png`, `motion.txt`, `prompt.md` |
-| 02 | `ep02-blackwing-shelf` | The Blackwing Containment Shelf | `still-master.png`, `motion.txt`, `prompt.md` |
-| 03 | `ep03-portal-collision` | The Portal Collision (Rowdy 3 / Dirk / Bart) | `still-master.png`, `motion.txt`, `prompt.md` |
+| 01 | `ep01-dreamers-basement` | The Dreamer's Basement (Project Moloch / Wendimoor) | Rendered (`final.mp4`) |
+| 02 | `ep02-blackwing-shelf` | The Blackwing Containment Shelf | Rendered (`final.mp4`) |
+| 03 | `ep03-portal-collision` | The Portal Collision (Rowdy 3 / Dirk / Bart) | Rendered (`final.mp4`) |
 
 ## One-Command Run
 
